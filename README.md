@@ -190,6 +190,7 @@ streamlit run travel_agent.py
 *Build AI agents that connect to tools, APIs, and data sources using the Model Context Protocol (MCP).*
 
 *   [✏️ ExcaliFlow MCP App](advanced_llm_apps/excaliflow/) - Draw and animate architecture diagrams directly inside your AI assistant.
+*      [♜ Battle Training MCP Agent](mcp_ai_agents/battle_training_mcp_agent/) - Write tank controllers and fight on a public ladder over MCP
 *   [📦 Dependency Upgrade Advisor](mcp_ai_agents/dependency_upgrade_advisor/) - Find breaking changes before upgrading your dependencies.
 *   [🔀 Multi-MCP Agent Router](mcp_ai_agents/multi_mcp_agent_router/) - Route tasks to specialized agents connected to different MCP servers.
 *   [🔌 OpenAI Remote MCP Tool Bridge](mcp_ai_agents/openai_remote_mcp_bridge/) - Connect OpenAI function calling to remote MCP servers.
